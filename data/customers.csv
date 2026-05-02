@@ -1,0 +1,311 @@
+customer_id,first_name,last_name,email,phone,gender,age,city_district,registration_date,acquisition_channel,segment,membership_type,loyalty_points,preferred_time,newsletter_opt_in
+C0001,Paul,Bond,lisacarney@example.org,2589080340,M,45,Kifisia,2024-02-23,Google Ads,Regular,None,12,Evening,False
+C0002,Shelby,Stanley,dwilliams@example.org,2930 387038,F,29,Chalandri,2023-12-21,Google Ads,Casual,10-Session Pack,71,Evening,True
+C0003,Candace,Carter,pduncan@example.net,+302705642752,F,43,Alimos,2023-11-16,Instagram,Casual,10-Session Pack,44,Evening,False
+C0004,Nancy,Thompson,iblake@example.com,210 6522948,F,16,Glyfada,2023-12-25,Instagram,Pro Trainee,None,47,Morning,True
+C0005,Cristian,Scott,holmeslouis@example.com,28820 33 060,M,34,Ilioupoli,2023-11-20,Word of Mouth,Enthusiast,None,13,Evening,True
+C0006,David,Baker,ashleybass@example.com,+302886335631,M,45,Alimos,2024-03-18,Instagram,Regular,None,214,Morning,False
+C0007,Ryan,Campbell,markdominguez@example.org,210 8523931,M,43,Piraeus,2023-10-10,Instagram,Regular,None,414,Morning,True
+C0008,Jennifer,Mcdaniel,carolynwilliams@example.org,6909 399104,F,44,Halandri,2023-11-10,Walk-in/Local,Casual,10-Session Pack,174,Afternoon,True
+C0009,Shannon,Nelson,ofisher@example.com,+306972121831,F,28,Nea Smyrni,2024-01-25,Google Ads,Casual,None,52,Morning,False
+C0010,Samantha,Ibarra,rwagner@example.com,(+30) 2012 4441,F,25,Nea Smyrni,2023-11-22,Google Ads,Casual,Monthly Pass,433,Afternoon,False
+C0011,Raymond,Bennett,pamelabrown@example.org,+30 2127 357511,M,26,Vari,2024-02-09,Walk-in/Local,Regular,None,274,Morning,False
+C0012,Pam,Lee,skelly@example.net,+306991483836,F,20,Alimos,2023-12-16,Referral Program,Enthusiast,Monthly Pass,150,Evening,False
+C0013,Emily,Myers,xcarrillo@example.net,210 4976605,F,43,Chalandri,2023-11-02,Word of Mouth,Regular,Monthly Pass,360,Morning,True
+C0014,Russell,Lindsey,bishopcarol@example.net,+30 6969 266744,M,43,Chalandri,2023-12-09,Word of Mouth,Casual,10-Session Pack,395,Afternoon,True
+C0015,Dennis,Hernandez,zperez@example.net,2182094959,M,29,Chalandri,2024-03-02,Google Ads,Pro Trainee,None,443,Morning,False
+C0016,Robert,Vargas,esosa@example.com,6910 526011,M,26,Vari,2024-01-22,Instagram,Enthusiast,None,325,Afternoon,True
+C0017,Richard,Murphy,mbarker@example.com,6904 843 140,M,36,Nea Smyrni,2023-11-18,Word of Mouth,Regular,None,107,Evening,False
+C0018,Jake,Moore,framirez@example.com,6998435401,M,45,Kifisia,2023-12-07,Google Ads,Regular,10-Session Pack,311,Evening,True
+C0019,Carlos,Acosta,jasmin85@example.com,+30 2304 663950,M,42,Chalandri,2023-12-02,Google Ads,Regular,10-Session Pack,83,Afternoon,False
+C0020,Victor,Kirk,davidsmith@example.net,+30 6913 871932,M,30,Alimos,2023-10-22,Instagram,Casual,Monthly Pass,112,Evening,False
+C0021,Holly,Lane,cwalker@example.org,2108300099,F,26,Chalandri,2024-01-10,Google Ads,Regular,Monthly Pass,420,Morning,False
+C0022,Gabriel,Gay,kathleen12@example.com,+302239792471,M,30,Piraeus,2023-10-17,Instagram,Enthusiast,Monthly Pass,33,Morning,False
+C0023,Jason,Walker,dwilliams@example.net,(+30) 2339 5405,M,28,Vari,2024-01-27,Google Ads,Casual,None,202,Evening,False
+C0024,Leonard,Collins,michael37@example.net,+30 2490 857201,M,26,Piraeus,2023-10-12,Instagram,Casual,10-Session Pack,71,Morning,False
+C0025,John,Flores,walshrussell@example.org,6946 438935,M,45,Ilioupoli,2024-01-13,Google Ads,Casual,None,219,Evening,False
+C0026,Wanda,Becker,rioslarry@example.com,2940 272 685,F,33,Chalandri,2024-02-29,Referral Program,Casual,None,70,Evening,False
+C0027,Anthony,Butler,tpark@example.org,2210 411552,M,20,Glyfada,2023-10-28,Word of Mouth,Enthusiast,None,440,Morning,True
+C0028,Stephen,Martinez,grahamelizabeth@example.com,+30 2939 338062,M,38,Marousi,2023-11-08,Word of Mouth,Enthusiast,None,405,Evening,False
+C0029,Cheryl,Burnett,ufrazier@example.com,2380 179 743,F,44,Kifisia,2023-12-16,Walk-in/Local,Regular,None,197,Afternoon,False
+C0030,Kevin,Lopez,kimberly46@example.org,6914 998 012,M,38,Piraeus,2024-01-21,Instagram,Casual,Monthly Pass,497,Evening,True
+C0031,Kelly,Bird,walterssydney@example.net,210 924 6027,F,28,Alimos,2023-11-27,Google Ads,Regular,None,384,Afternoon,False
+C0032,Joseph,Porter,angelaphelps@example.net,6939 697 591,M,28,Piraeus,2023-11-02,Word of Mouth,Regular,Monthly Pass,222,Morning,False
+C0033,George,Hatfield,tmcmahon@example.net,2240327046,M,22,Piraeus,2023-10-10,Word of Mouth,Casual,None,497,Evening,True
+C0034,Dawn,Gallagher,imorrison@example.org,2740 614 172,F,41,Kifisia,2024-01-12,Walk-in/Local,Regular,None,445,Evening,False
+C0035,Denise,Brown,christopherdominguez@example.org,+302427686499,F,45,Alimos,2024-01-14,Instagram,Regular,None,311,Morning,True
+C0036,Maria,Burke,martinezmichael@example.com,(+30) 2330 6657,F,36,Marousi,2024-03-02,Google Ads,Regular,None,276,Evening,True
+C0037,Robert,West,curtis34@example.net,+302851922928,M,44,Nea Smyrni,2024-01-11,Instagram,Regular,Monthly Pass,250,Morning,True
+C0038,Joseph,Turner,xthomas@example.org,+30 6952 435633,M,33,Piraeus,2024-02-20,Instagram,Casual,None,122,Morning,True
+C0039,Angel,Garrett,grace02@example.com,2310 255276,F,43,Kifisia,2023-11-08,Word of Mouth,Regular,Monthly Pass,43,Evening,False
+C0040,Joseph,Savage,nicholasbaker@example.org,+302527042077,M,27,Alimos,2024-03-17,Word of Mouth,Regular,None,392,Morning,True
+C0041,Nathan,Brewer,lisaking@example.com,+302376210674,M,40,Alimos,2023-12-23,Instagram,Regular,Monthly Pass,84,Afternoon,False
+C0042,Thomas,White,watkinstonya@example.org,24930 38 867,M,24,Alimos,2023-11-17,Facebook Ads,Enthusiast,10-Session Pack,386,Evening,True
+C0043,Tony,Garza,dunlaptravis@example.net,(+30) 6967 0558,M,34,Halandri,2023-10-25,Word of Mouth,Regular,Monthly Pass,343,Evening,False
+C0044,Stephanie,Cervantes,lindsaybrown@example.net,+306990400248,F,36,Alimos,2023-10-13,Google Ads,Casual,None,231,Morning,True
+C0045,Joshua,Contreras,gregory95@example.com,6935 011 342,M,29,Kifisia,2024-01-22,Google Ads,Casual,None,173,Morning,True
+C0046,Barbara,Riley,amandaschmitt@example.net,+30 6943 696024,F,43,Chalandri,2023-12-11,Google Ads,Regular,None,3,Morning,True
+C0047,Brandon,Mcgee,brittneysingh@example.net,+30 6979 445808,M,29,Kifisia,2024-02-04,Google Ads,Casual,Monthly Pass,463,Morning,False
+C0048,James,Alvarado,heidiandrade@example.org,(+30) 6979 5029,M,27,Alimos,2023-10-07,Google Ads,Regular,None,121,Afternoon,False
+C0049,Kevin,Rodriguez,markrichards@example.net,+30 6989 597063,M,19,Alimos,2024-01-03,Google Ads,Pro Trainee,None,67,Evening,False
+C0050,William,Rodriguez,benjaminrebecca@example.com,+30 2531 129426,M,32,Vari,2024-03-30,Instagram,Regular,Monthly Pass,413,Afternoon,True
+C0051,Julie,Pugh,stephanieduran@example.com,210 6675187,F,28,Kifisia,2024-01-09,Google Ads,Regular,None,337,Afternoon,False
+C0052,Martha,Rodriguez,perezpatricia@example.net,+302659875647,F,38,Halandri,2023-11-13,Referral Program,Regular,Monthly Pass,239,Evening,True
+C0053,Tammy,Johnson,brianna28@example.org,(+30) 6913 8948,F,45,Kifisia,2023-11-09,Google Ads,Regular,None,31,Afternoon,False
+C0054,Ashley,Ball,lbrown@example.com,2480 925 226,F,28,Chalandri,2024-03-23,Word of Mouth,Regular,None,98,Morning,False
+C0055,Barbara,Williams,hurstcarol@example.org,+30 6916 756154,F,18,Halandri,2024-02-26,Instagram,Pro Trainee,Monthly Pass,93,Afternoon,False
+C0056,Jamie,Cisneros,scott54@example.net,6916139242,F,32,Kifisia,2024-01-27,Facebook Ads,Regular,None,226,Evening,True
+C0057,John,Benson,owhitaker@example.net,2090 143 298,M,16,Alimos,2023-11-28,Google Ads,Pro Trainee,Monthly Pass,428,Morning,True
+C0058,Matthew,Schneider,bwolf@example.com,+302973078523,M,30,Chalandri,2024-02-04,Instagram,Pro Trainee,None,85,Afternoon,False
+C0059,Jacob,Tate,rodney34@example.net,6957973896,M,37,Chalandri,2023-12-16,Facebook Ads,Casual,None,442,Afternoon,True
+C0060,Luis,White,phillipfry@example.com,+30 2551 502413,M,27,Halandri,2024-03-25,Referral Program,Casual,10-Session Pack,1,Afternoon,False
+C0061,Randy,Gallagher,maddenandrea@example.org,210 6520436,M,47,Vari,2023-11-04,Walk-in/Local,Casual,Monthly Pass,146,Afternoon,False
+C0062,Ronald,Brown,ashley05@example.net,(+30) 2704 8222,M,26,Chalandri,2024-03-12,Google Ads,Casual,Monthly Pass,151,Morning,True
+C0063,Lauren,Lowery,carolynvasquez@example.com,2590 610424,F,40,Alimos,2024-02-26,Google Ads,Casual,None,31,Evening,False
+C0064,Travis,Glass,nperez@example.org,2793069832,M,26,Glyfada,2024-02-27,Word of Mouth,Regular,Monthly Pass,299,Afternoon,True
+C0065,David,Perez,sherry41@example.net,+302125099985,M,23,Alimos,2024-01-30,Facebook Ads,Casual,None,41,Morning,True
+C0066,Jacob,Evans,raven88@example.com,2108353025,M,41,Kifisia,2023-11-24,Word of Mouth,Casual,None,345,Morning,False
+C0067,Jared,Bailey,vhernandez@example.net,+30 2008 451365,M,21,Ilioupoli,2023-12-21,Word of Mouth,Enthusiast,10-Session Pack,126,Evening,True
+C0068,Sandra,Foster,jramirez@example.com,6983467309,F,41,Kifisia,2023-11-12,Google Ads,Casual,None,214,Evening,False
+C0069,Michael,Johnston,ryan85@example.net,25430 34 132,M,26,Chalandri,2023-12-11,Walk-in/Local,Enthusiast,10-Session Pack,342,Evening,False
+C0070,Stacey,Brooks,crobles@example.net,21890 99 287,F,29,Piraeus,2023-10-16,Google Ads,Casual,None,202,Morning,False
+C0071,Kelly,Cook,jgentry@example.com,23820 75 768,F,36,Nea Smyrni,2023-10-25,Instagram,Casual,None,475,Morning,True
+C0072,Justin,Yu,hbrown@example.com,210 9296535,M,39,Ilioupoli,2023-12-18,Instagram,Regular,None,288,Morning,True
+C0073,Wyatt,Taylor,wilsonkathryn@example.net,+30 6958 205724,M,42,Chalandri,2023-10-26,Word of Mouth,Regular,10-Session Pack,259,Afternoon,True
+C0074,Alicia,Hernandez,billywallace@example.org,(+30) 2482 7054,F,29,Kifisia,2023-12-18,Google Ads,Enthusiast,Monthly Pass,450,Morning,False
+C0075,Katelyn,Carey,nheath@example.net,6933 711 291,F,27,Marousi,2023-12-03,Google Ads,Enthusiast,10-Session Pack,224,Evening,False
+C0076,Theresa,Hinton,lingabriel@example.org,6970 334 515,F,37,Alimos,2024-02-06,Word of Mouth,Enthusiast,Monthly Pass,4,Evening,False
+C0077,Michele,Cook,angelapatton@example.org,210 351 5977,F,43,Kifisia,2024-02-07,Instagram,Casual,Monthly Pass,480,Morning,False
+C0078,Harold,Goodman,mcbridejames@example.org,+302715187068,M,25,Kifisia,2024-02-09,Word of Mouth,Casual,10-Session Pack,380,Evening,True
+C0079,Ronald,Nelson,tuckermichelle@example.org,2040 277 595,M,26,Piraeus,2024-02-27,Google Ads,Enthusiast,None,309,Morning,False
+C0080,Jeremiah,Wallace,ashley91@example.org,+30 6927 336462,M,24,Piraeus,2023-12-19,Instagram,Enthusiast,None,258,Afternoon,False
+C0081,Deborah,Woods,bridgetlamb@example.com,+306987943512,F,30,Glyfada,2024-02-20,Word of Mouth,Pro Trainee,None,47,Evening,False
+C0082,Teresa,Sanchez,phamjason@example.net,6951034794,F,33,Glyfada,2023-12-28,Google Ads,Regular,10-Session Pack,1,Afternoon,True
+C0083,Brian,Cox,knelson@example.com,+302382482192,M,45,Piraeus,2023-11-26,Instagram,Regular,10-Session Pack,82,Evening,False
+C0084,Scott,Kidd,brownjames@example.net,+30 6935 239258,M,35,Halandri,2024-01-21,Google Ads,Enthusiast,None,287,Morning,True
+C0085,Benjamin,Brown,brendawinters@example.com,2190 057879,M,24,Marousi,2024-03-22,Google Ads,Casual,Monthly Pass,279,Morning,False
+C0086,David,Beltran,jennifercoffey@example.com,6901 071 604,M,25,Alimos,2024-01-03,Facebook Ads,Pro Trainee,10-Session Pack,75,Afternoon,True
+C0087,Rhonda,Flores,nicholsjoshua@example.org,+302405649919,F,19,Piraeus,2023-10-17,Instagram,Enthusiast,None,186,Morning,False
+C0088,Stephanie,White,jessicadudley@example.com,+30 6992 174146,F,31,Chalandri,2023-11-25,Walk-in/Local,Regular,Monthly Pass,341,Morning,False
+C0089,Charlotte,Hayes,tweeks@example.org,210 778 6707,F,35,Halandri,2023-12-22,Google Ads,Enthusiast,10-Session Pack,498,Evening,True
+C0090,Jason,Chaney,ywalsh@example.net,+30 6938 384890,M,25,Marousi,2023-11-20,Word of Mouth,Enthusiast,None,499,Morning,False
+C0091,William,Schwartz,smithdaryl@example.org,+30 2178 483716,M,22,Marousi,2023-11-13,Walk-in/Local,Casual,Monthly Pass,377,Afternoon,False
+C0092,Latoya,Munoz,kathrynsmith@example.org,210 900 5214,F,28,Chalandri,2024-01-04,Word of Mouth,Pro Trainee,None,136,Morning,True
+C0093,Melissa,Mckee,gobrien@example.com,2360 875887,F,37,Glyfada,2023-11-01,Instagram,Regular,10-Session Pack,439,Afternoon,True
+C0094,Brian,Garcia,bryangreen@example.net,6940350540,M,24,Vari,2023-11-15,Instagram,Enthusiast,10-Session Pack,179,Afternoon,True
+C0095,Amy,Olsen,adamsthomas@example.net,6967621854,F,29,Glyfada,2024-03-25,Instagram,Casual,10-Session Pack,337,Morning,False
+C0096,Matthew,Murillo,qgordon@example.com,2101630891,M,28,Piraeus,2024-01-22,Facebook Ads,Enthusiast,None,442,Morning,False
+C0097,William,Moreno,itaylor@example.org,210 589 5748,M,36,Alimos,2023-10-03,Referral Program,Regular,10-Session Pack,204,Evening,False
+C0098,Steven,Ferguson,xhenry@example.org,(+30) 2023 9840,M,22,Kifisia,2024-01-14,Facebook Ads,Casual,10-Session Pack,449,Afternoon,True
+C0099,Bryan,Wiley,drodriguez@example.com,2010033630,M,25,Piraeus,2023-11-24,Google Ads,Pro Trainee,None,19,Morning,False
+C0100,Steven,Ingram,samanthabrown@example.net,+302149918783,M,33,Nea Smyrni,2023-10-20,Walk-in/Local,Casual,10-Session Pack,223,Evening,True
+C0101,Stephen,Howard,lmoody@example.com,2090 544 862,M,34,Ilioupoli,2023-10-13,Facebook Ads,Casual,None,97,Afternoon,True
+C0102,Jennifer,Coleman,lewispaula@example.org,+306921333757,F,27,Halandri,2024-03-20,Google Ads,Pro Trainee,Monthly Pass,0,Evening,True
+C0103,David,Coffey,gilmoretravis@example.org,6933939220,M,21,Halandri,2023-11-23,Google Ads,Pro Trainee,None,35,Evening,False
+C0104,Brian,Martinez,dchristensen@example.com,210 2067498,M,44,Nea Smyrni,2023-12-12,Walk-in/Local,Regular,None,339,Morning,False
+C0105,Joy,Cisneros,lopeztammy@example.net,6904492730,F,41,Piraeus,2024-03-21,Word of Mouth,Regular,None,341,Afternoon,False
+C0106,Andrew,Herring,esexton@example.org,+30 6961 445492,M,37,Piraeus,2023-11-03,Referral Program,Regular,Monthly Pass,283,Morning,True
+C0107,Matthew,Hill,payala@example.org,210 372 7415,M,35,Halandri,2024-02-08,Google Ads,Casual,None,346,Evening,True
+C0108,Linda,Johnson,charles98@example.com,2091020430,F,41,Ilioupoli,2024-02-29,Walk-in/Local,Casual,Monthly Pass,154,Afternoon,True
+C0109,Travis,Moss,vasquezjohn@example.com,2660 650 594,M,34,Piraeus,2023-11-24,Google Ads,Regular,None,107,Afternoon,False
+C0110,Dylan,Mooney,michellelawrence@example.org,+302542201033,M,32,Vari,2024-02-18,Google Ads,Enthusiast,None,226,Evening,True
+C0111,Eric,Smith,kimbrown@example.com,210 751 3430,M,34,Vari,2024-02-02,Google Ads,Enthusiast,None,406,Evening,True
+C0112,Wesley,Norris,rlivingston@example.net,+30 2104 654416,M,39,Kifisia,2023-10-28,Walk-in/Local,Enthusiast,Monthly Pass,145,Evening,False
+C0113,Nicole,Mann,angelicastout@example.net,+30 6933 470387,F,24,Chalandri,2024-03-04,Word of Mouth,Casual,None,344,Afternoon,True
+C0114,Nancy,Wong,donna56@example.org,+302757030699,F,31,Marousi,2024-03-08,Word of Mouth,Regular,Monthly Pass,12,Morning,True
+C0115,Elizabeth,Olson,hvaldez@example.org,2103957509,F,37,Ilioupoli,2024-02-14,Instagram,Casual,10-Session Pack,435,Morning,False
+C0116,Kristen,Baker,ronaldsanford@example.net,+306925342183,F,38,Ilioupoli,2023-10-28,Referral Program,Regular,Monthly Pass,99,Evening,False
+C0117,Stephanie,Brown,hornian@example.org,210 543 9405,F,40,Halandri,2024-01-09,Instagram,Regular,None,124,Morning,True
+C0118,Ryan,Henderson,stephaniebuckley@example.com,2755091490,M,21,Halandri,2023-11-22,Walk-in/Local,Enthusiast,None,112,Morning,False
+C0119,Jill,Wood,wwilson@example.net,2102453899,F,26,Alimos,2024-01-02,Instagram,Regular,10-Session Pack,127,Morning,False
+C0120,Charles,Johnson,coltonperry@example.net,+302683674103,M,26,Vari,2023-10-07,Instagram,Casual,None,341,Evening,False
+C0121,Christina,Travis,ramosbradley@example.org,26700 70 611,F,46,Vari,2023-10-05,Instagram,Casual,10-Session Pack,313,Evening,False
+C0122,Patricia,Pruitt,kari28@example.net,6911 106122,F,35,Vari,2023-10-27,Instagram,Enthusiast,None,459,Morning,False
+C0123,Justin,Henry,haley62@example.org,2020 177 258,M,39,Piraeus,2024-03-15,Walk-in/Local,Regular,10-Session Pack,384,Morning,False
+C0124,Samuel,Hicks,jennifer87@example.org,+30 2849 417553,M,46,Alimos,2024-02-11,Word of Mouth,Casual,Monthly Pass,248,Evening,True
+C0125,Jerome,Mclean,jessicaschultz@example.com,+306956608798,M,30,Vari,2024-03-19,Google Ads,Casual,10-Session Pack,39,Evening,False
+C0126,Michael,Cowan,wnewton@example.com,2670419234,M,25,Piraeus,2023-10-03,Referral Program,Enthusiast,None,171,Afternoon,True
+C0127,Angelica,Price,medinatonya@example.net,+30 6947 327324,F,26,Marousi,2023-10-21,Instagram,Casual,Monthly Pass,118,Afternoon,True
+C0128,Lindsay,Guzman,tammybaker@example.net,210 269 2671,F,40,Chalandri,2023-11-11,Word of Mouth,Enthusiast,None,32,Afternoon,False
+C0129,Lance,Martinez,jonesmichael@example.com,210 0306930,M,28,Alimos,2023-10-14,Referral Program,Enthusiast,None,238,Afternoon,True
+C0130,Daniel,Chan,ocrane@example.com,(+30) 2800 3797,M,28,Halandri,2023-12-30,Word of Mouth,Casual,Monthly Pass,199,Evening,True
+C0131,Wesley,Jackson,natalie58@example.org,+30 2229 266125,M,49,Ilioupoli,2024-02-13,Google Ads,Casual,10-Session Pack,194,Afternoon,True
+C0132,Stanley,Phillips,leslie51@example.org,210 778 0729,M,21,Piraeus,2024-01-28,Facebook Ads,Pro Trainee,10-Session Pack,385,Afternoon,False
+C0133,Mark,White,timothy05@example.com,2270309505,M,42,Alimos,2024-01-14,Word of Mouth,Regular,Monthly Pass,409,Evening,True
+C0134,Justin,Murphy,amandalee@example.org,+30 6993 037264,M,40,Chalandri,2024-03-30,Instagram,Regular,None,139,Afternoon,False
+C0135,Jessica,Diaz,blairrebecca@example.org,6974455123,F,18,Halandri,2024-03-16,Google Ads,Enthusiast,None,172,Evening,False
+C0136,Thomas,Ingram,troth@example.net,+30 6935 252590,M,27,Marousi,2024-03-04,Walk-in/Local,Pro Trainee,Monthly Pass,430,Afternoon,True
+C0137,Daniel,Vasquez,zacharyriley@example.org,2210 997 627,M,25,Alimos,2023-10-16,Word of Mouth,Pro Trainee,None,13,Afternoon,True
+C0138,Allison,Ferguson,jason49@example.net,26040 66 881,F,20,Halandri,2024-03-28,Word of Mouth,Enthusiast,None,69,Afternoon,True
+C0139,Roberto,Brown,petersoncheryl@example.com,(+30) 2950 9226,M,26,Piraeus,2024-03-04,Referral Program,Regular,None,194,Afternoon,True
+C0140,Karen,Parks,linlinda@example.org,+306954605876,F,36,Nea Smyrni,2023-11-15,Walk-in/Local,Casual,None,172,Afternoon,False
+C0141,Julie,Aguirre,simmonskelly@example.org,2687007854,F,31,Piraeus,2024-03-22,Google Ads,Enthusiast,None,427,Morning,False
+C0142,Marcus,Boyd,adam87@example.com,2408063420,M,25,Alimos,2023-11-03,Instagram,Regular,None,26,Afternoon,True
+C0143,Andre,Simmons,qgutierrez@example.net,6946 582 508,M,45,Kifisia,2023-10-07,Google Ads,Regular,None,399,Evening,True
+C0144,Stephen,Donovan,ashleyschultz@example.net,24130 12 906,M,28,Glyfada,2023-10-22,Walk-in/Local,Pro Trainee,None,486,Morning,True
+C0145,Benjamin,Berry,ricardo74@example.net,2520 908 321,M,48,Glyfada,2024-03-20,Google Ads,Casual,10-Session Pack,318,Morning,True
+C0146,Gregory,Lynch,dennispalmer@example.com,210 9852460,M,29,Vari,2024-01-29,Word of Mouth,Regular,None,342,Morning,True
+C0147,Robin,Russo,james53@example.com,2570984740,F,36,Piraeus,2024-01-10,Walk-in/Local,Casual,None,392,Afternoon,True
+C0148,Andrew,Padilla,zwest@example.net,2230 663 097,M,44,Ilioupoli,2024-03-12,Referral Program,Regular,Monthly Pass,493,Evening,True
+C0149,Daniel,Brooks,mariah03@example.org,2520 917001,M,46,Marousi,2024-03-01,Instagram,Casual,None,493,Afternoon,True
+C0150,Scott,Macdonald,jonathanyoung@example.com,6991 432574,M,40,Glyfada,2024-02-29,Referral Program,Casual,10-Session Pack,475,Afternoon,False
+C0151,Debra,Fleming,mclaughlinjustin@example.com,2940 764398,F,34,Chalandri,2024-02-18,Google Ads,Casual,Monthly Pass,38,Evening,True
+C0152,Raymond,Meyers,timothywilson@example.com,+30 2577 073470,M,28,Piraeus,2023-10-25,Referral Program,Regular,None,435,Evening,True
+C0153,Peter,Turner,rhonda69@example.net,2108465766,M,36,Glyfada,2023-10-09,Google Ads,Enthusiast,None,177,Evening,False
+C0154,Tyrone,Rodriguez,aaron63@example.com,+306988467604,M,36,Kifisia,2024-01-26,Instagram,Regular,10-Session Pack,259,Evening,False
+C0155,Regina,Bryant,badams@example.com,2500000357,F,16,Halandri,2024-03-18,Walk-in/Local,Pro Trainee,10-Session Pack,421,Afternoon,True
+C0156,James,Harrington,nathancarter@example.net,(+30) 2359 1919,M,38,Nea Smyrni,2023-12-08,Google Ads,Regular,None,325,Afternoon,True
+C0157,Frances,Norris,ericmcclure@example.net,2973065323,F,35,Marousi,2024-02-29,Google Ads,Casual,Monthly Pass,375,Evening,False
+C0158,Tonya,Turner,kiara31@example.net,2330231540,F,37,Alimos,2023-12-02,Walk-in/Local,Enthusiast,None,396,Afternoon,False
+C0159,Taylor,Campbell,alyssa93@example.org,+302281214623,M,35,Ilioupoli,2023-11-30,Walk-in/Local,Casual,10-Session Pack,137,Afternoon,True
+C0160,Dana,Atkins,rachelking@example.net,(+30) 2557 2061,F,29,Kifisia,2023-10-02,Word of Mouth,Pro Trainee,None,142,Afternoon,True
+C0161,John,Mccann,calvinkane@example.org,23640 15 718,M,46,Vari,2024-02-14,Word of Mouth,Casual,10-Session Pack,291,Evening,False
+C0162,Jennifer,Martinez,omullen@example.com,210 780 2150,F,21,Glyfada,2023-10-29,Word of Mouth,Pro Trainee,Monthly Pass,253,Afternoon,True
+C0163,Janet,Henderson,williamsondenise@example.net,+306962472298,F,37,Chalandri,2023-11-24,Google Ads,Casual,Monthly Pass,181,Afternoon,False
+C0164,Christopher,Hernandez,kpetersen@example.com,(+30) 2865 6901,M,26,Ilioupoli,2024-03-17,Instagram,Enthusiast,None,359,Afternoon,True
+C0165,Larry,Mendez,christopher39@example.com,6990 205793,M,41,Chalandri,2023-10-25,Google Ads,Regular,None,43,Morning,False
+C0166,Angela,White,zachary77@example.org,210 2370768,F,23,Alimos,2024-03-10,Referral Program,Pro Trainee,None,388,Morning,False
+C0167,Dylan,Christian,breannanguyen@example.net,210 5382334,M,42,Vari,2023-12-14,Word of Mouth,Casual,None,229,Morning,True
+C0168,Bruce,Johnson,zrogers@example.org,27950 28 731,M,34,Chalandri,2023-12-03,Instagram,Regular,None,207,Evening,True
+C0169,Antonio,Weber,elynn@example.net,6935 017 390,M,20,Ilioupoli,2023-10-03,Instagram,Pro Trainee,Monthly Pass,188,Afternoon,False
+C0170,Allison,Salas,markperkins@example.org,6940 239074,F,38,Alimos,2023-10-02,Facebook Ads,Regular,None,169,Afternoon,False
+C0171,Kimberly,Prince,turnerstephen@example.org,+30 2851 106557,F,33,Piraeus,2024-02-22,Google Ads,Regular,None,128,Morning,True
+C0172,Cory,Jackson,matthewsrebekah@example.org,+302378780654,M,31,Nea Smyrni,2024-03-24,Word of Mouth,Regular,10-Session Pack,61,Evening,True
+C0173,Eric,Nelson,timothydougherty@example.org,2103177177,M,31,Chalandri,2024-01-05,Word of Mouth,Regular,10-Session Pack,378,Afternoon,False
+C0174,Tom,Martin,ejames@example.org,(+30) 6930 3874,M,43,Alimos,2024-02-21,Word of Mouth,Regular,10-Session Pack,305,Afternoon,True
+C0175,Brenda,Jackson,sarah26@example.net,+30 2617 352134,F,31,Piraeus,2023-12-24,Google Ads,Regular,10-Session Pack,116,Afternoon,True
+C0176,Thomas,Prince,hjenkins@example.com,+30 6976 365049,M,20,Glyfada,2023-10-21,Referral Program,Pro Trainee,None,362,Evening,True
+C0177,Kim,Nunez,glen53@example.net,6951081732,F,30,Glyfada,2023-10-11,Facebook Ads,Casual,None,498,Morning,False
+C0178,Mark,Keller,amanda06@example.net,29310 32 320,M,44,Marousi,2024-03-21,Word of Mouth,Casual,Monthly Pass,326,Afternoon,True
+C0179,Kelly,Farmer,gallagheramy@example.org,6939 515 669,F,29,Glyfada,2023-11-20,Word of Mouth,Pro Trainee,Monthly Pass,293,Afternoon,False
+C0180,Jordan,Hendricks,denise08@example.net,22230 34 350,M,33,Vari,2024-01-24,Facebook Ads,Enthusiast,None,174,Morning,True
+C0181,Ronald,Phillips,tonydixon@example.net,+30 6942 578614,M,33,Vari,2023-11-01,Walk-in/Local,Regular,10-Session Pack,58,Morning,False
+C0182,Thomas,Vargas,steven89@example.com,6965446285,M,40,Kifisia,2023-10-22,Google Ads,Regular,None,295,Evening,True
+C0183,Elizabeth,Rios,lauren12@example.com,2550 996051,F,26,Marousi,2024-02-25,Word of Mouth,Casual,None,415,Evening,False
+C0184,Deborah,Oliver,brittanygarcia@example.net,2101166701,F,24,Chalandri,2023-12-31,Word of Mouth,Casual,None,60,Evening,False
+C0185,Jacob,Lowe,cindy97@example.org,2689064758,M,44,Ilioupoli,2024-03-28,Instagram,Regular,Monthly Pass,404,Evening,True
+C0186,Heather,Palmer,vbowman@example.net,2820 025194,F,41,Halandri,2023-11-03,Walk-in/Local,Regular,Monthly Pass,230,Afternoon,False
+C0187,Taylor,Bell,juarezsarah@example.com,+30 2759 585960,F,43,Halandri,2024-01-11,Facebook Ads,Regular,None,156,Evening,True
+C0188,Michael,Smith,jmitchell@example.net,210 0695192,M,41,Kifisia,2023-11-25,Facebook Ads,Casual,10-Session Pack,485,Morning,True
+C0189,Leonard,Lawson,qhenderson@example.com,27810 51 686,M,20,Kifisia,2024-01-15,Instagram,Pro Trainee,None,80,Morning,True
+C0190,Anthony,Park,tinasawyer@example.com,2780 323 954,M,24,Kifisia,2024-01-20,Google Ads,Pro Trainee,None,80,Morning,False
+C0191,Kevin,Garcia,carmen22@example.org,+302073355807,M,39,Ilioupoli,2023-12-19,Facebook Ads,Regular,10-Session Pack,240,Afternoon,True
+C0192,Elizabeth,Fitzgerald,fford@example.net,2583052353,F,32,Piraeus,2024-01-11,Referral Program,Regular,10-Session Pack,361,Afternoon,False
+C0193,Alison,Miller,erinhoward@example.com,6928004573,F,24,Chalandri,2023-11-27,Google Ads,Casual,10-Session Pack,473,Afternoon,True
+C0194,Melissa,Willis,tyler59@example.com,2109970370,F,31,Kifisia,2024-03-18,Facebook Ads,Enthusiast,10-Session Pack,278,Morning,True
+C0195,Nathan,Perez,kimanna@example.com,+302059326424,M,33,Marousi,2023-10-17,Referral Program,Regular,Monthly Pass,36,Morning,True
+C0196,Jason,Robbins,sarnold@example.com,+306938985385,M,47,Piraeus,2024-01-25,Word of Mouth,Casual,Monthly Pass,304,Evening,False
+C0197,Carly,Smith,rebeccaholland@example.org,210 7155443,F,23,Kifisia,2024-02-10,Word of Mouth,Pro Trainee,None,239,Evening,False
+C0198,Lori,Garcia,williamnichols@example.net,2108851326,F,40,Halandri,2024-02-22,Instagram,Enthusiast,None,482,Afternoon,False
+C0199,Renee,Martinez,kevin87@example.com,+302975330064,F,23,Kifisia,2024-03-18,Google Ads,Pro Trainee,None,306,Morning,False
+C0200,Mary,Phillips,bateswilliam@example.org,2937041408,F,28,Ilioupoli,2024-03-18,Instagram,Enthusiast,None,128,Morning,True
+C0201,Rebekah,Jones,hjohnson@example.org,210 2361330,F,32,Ilioupoli,2024-03-15,Walk-in/Local,Regular,Monthly Pass,300,Morning,False
+C0202,Christopher,Hart,hbell@example.org,+306909031635,M,43,Glyfada,2023-10-29,Google Ads,Regular,None,390,Morning,False
+C0203,Andrew,Ayers,vanessa76@example.com,2430 408786,M,24,Vari,2024-01-14,Instagram,Pro Trainee,None,469,Afternoon,True
+C0204,Julia,Hernandez,dylan40@example.net,210 597 2291,F,36,Halandri,2024-02-03,Instagram,Enthusiast,None,325,Afternoon,True
+C0205,Angela,Hansen,sharpregina@example.org,210 328 3433,F,37,Nea Smyrni,2023-11-13,Word of Mouth,Casual,Monthly Pass,209,Afternoon,False
+C0206,Antonio,Riley,keycharles@example.com,(+30) 6927 3775,M,43,Kifisia,2024-02-09,Referral Program,Casual,None,439,Morning,False
+C0207,Daniel,Gardner,vrodriguez@example.com,+306990452956,M,38,Vari,2023-11-12,Instagram,Regular,10-Session Pack,147,Evening,False
+C0208,Catherine,Schneider,carterteresa@example.com,210 007 5594,F,35,Glyfada,2024-01-29,Instagram,Enthusiast,None,232,Morning,False
+C0209,David,Williams,eball@example.net,2105937955,M,20,Nea Smyrni,2023-11-29,Walk-in/Local,Pro Trainee,None,59,Afternoon,True
+C0210,Antonio,Reyes,brian51@example.org,6995 743 233,M,43,Alimos,2023-10-25,Instagram,Casual,Monthly Pass,236,Afternoon,True
+C0211,Kevin,Townsend,frederick24@example.org,2000 531 838,M,31,Alimos,2023-10-02,Google Ads,Regular,10-Session Pack,185,Evening,False
+C0212,Holly,Bishop,janetvelez@example.org,210 0055191,F,45,Vari,2024-03-02,Instagram,Regular,None,389,Morning,True
+C0213,Melissa,Mcdaniel,michael65@example.org,2100 186724,F,20,Alimos,2023-10-16,Google Ads,Pro Trainee,Monthly Pass,67,Afternoon,False
+C0214,Joshua,Beck,larrycastillo@example.net,2120 064 755,M,40,Vari,2024-02-04,Google Ads,Enthusiast,Monthly Pass,62,Morning,True
+C0215,Amy,Arnold,barbaravargas@example.org,(+30) 2390 9418,F,40,Marousi,2024-01-20,Instagram,Enthusiast,None,159,Evening,True
+C0216,Troy,Taylor,collinmonroe@example.org,2100830513,M,42,Halandri,2023-11-24,Instagram,Regular,10-Session Pack,47,Morning,True
+C0217,Jeremy,Owen,adriangrant@example.net,6990 354 090,M,39,Kifisia,2023-10-12,Referral Program,Regular,Monthly Pass,331,Morning,False
+C0218,Tracie,Jones,timothy29@example.com,(+30) 6933 0698,F,44,Piraeus,2024-01-28,Instagram,Casual,Monthly Pass,260,Evening,False
+C0219,Amanda,Morse,pattersonedward@example.com,6979130942,F,35,Vari,2024-02-29,Word of Mouth,Casual,10-Session Pack,241,Morning,False
+C0220,Michelle,Huang,scott90@example.org,6959 620310,F,35,Marousi,2023-10-25,Word of Mouth,Enthusiast,10-Session Pack,196,Morning,True
+C0221,Jamie,Ayala,richard53@example.org,(+30) 6923 8841,F,20,Piraeus,2023-11-06,Google Ads,Enthusiast,Monthly Pass,395,Afternoon,False
+C0222,Jacob,Costa,bstewart@example.com,2590175946,M,30,Alimos,2023-10-27,Word of Mouth,Pro Trainee,10-Session Pack,136,Morning,False
+C0223,Chad,Norman,brianwilliams@example.net,2300 654300,M,27,Piraeus,2023-12-06,Google Ads,Pro Trainee,Monthly Pass,428,Evening,False
+C0224,Andre,Haas,carpentersandra@example.net,(+30) 2414 1081,M,29,Vari,2023-10-10,Facebook Ads,Regular,Monthly Pass,275,Afternoon,False
+C0225,James,Beck,igarcia@example.com,6973 427449,M,28,Alimos,2023-10-23,Google Ads,Enthusiast,Monthly Pass,390,Evening,False
+C0226,Charles,Munoz,thomas53@example.net,+306986952895,M,23,Nea Smyrni,2024-03-30,Instagram,Pro Trainee,Monthly Pass,445,Morning,True
+C0227,Paula,Young,michael16@example.com,2791037524,F,36,Halandri,2024-01-11,Google Ads,Enthusiast,None,119,Afternoon,True
+C0228,Shawn,Miller,rsteele@example.com,2105341135,M,32,Vari,2023-11-10,Facebook Ads,Casual,10-Session Pack,361,Afternoon,False
+C0229,Melissa,Olson,williammorgan@example.com,2730 438786,F,45,Marousi,2023-12-20,Word of Mouth,Regular,10-Session Pack,253,Morning,True
+C0230,Alexa,Wilson,robbinsrobert@example.net,+30 6946 119157,F,38,Ilioupoli,2023-11-20,Word of Mouth,Casual,None,169,Morning,False
+C0231,Kristin,Gutierrez,zunigachristian@example.com,210 8877625,F,17,Alimos,2023-11-23,Google Ads,Pro Trainee,10-Session Pack,466,Afternoon,True
+C0232,Joshua,Warren,milesreginald@example.org,210 597 6300,M,29,Halandri,2024-03-26,Walk-in/Local,Regular,None,445,Evening,True
+C0233,David,Hoffman,sarahingram@example.org,+306925847652,M,24,Vari,2023-12-07,Google Ads,Casual,None,400,Afternoon,False
+C0234,Steve,Daniels,colin06@example.org,(+30) 6936 0974,M,44,Halandri,2023-11-20,Referral Program,Regular,Monthly Pass,332,Morning,False
+C0235,Michael,Patterson,marshalladrian@example.net,+30 6980 175004,M,42,Halandri,2024-02-09,Google Ads,Regular,None,488,Afternoon,False
+C0236,Samantha,Taylor,samantha55@example.net,210 3442610,F,42,Glyfada,2023-12-10,Google Ads,Regular,10-Session Pack,316,Morning,True
+C0237,Patrick,Brady,pattersonsusan@example.org,2210 478282,M,42,Piraeus,2024-02-10,Google Ads,Casual,10-Session Pack,116,Evening,True
+C0238,Gene,Christensen,michael80@example.com,2500081271,M,38,Kifisia,2024-02-04,Instagram,Regular,None,389,Evening,True
+C0239,Gina,Watson,rogersbrent@example.net,(+30) 6918 0673,F,39,Marousi,2024-01-26,Word of Mouth,Regular,None,355,Afternoon,True
+C0240,Jim,Oconnell,hbanks@example.org,2700 067318,M,19,Nea Smyrni,2024-01-08,Google Ads,Enthusiast,None,407,Morning,False
+C0241,Sarah,Turner,bradjohnson@example.com,+306929955599,F,36,Nea Smyrni,2023-12-12,Walk-in/Local,Regular,Monthly Pass,220,Morning,True
+C0242,Jillian,Hoffman,ashleyrichard@example.org,+302825405080,F,34,Halandri,2024-02-23,Instagram,Enthusiast,10-Session Pack,289,Evening,True
+C0243,Emily,Hernandez,joseph24@example.net,+30 2767 153508,F,30,Marousi,2023-12-14,Word of Mouth,Regular,Monthly Pass,40,Evening,False
+C0244,Kevin,Steele,underwooddebra@example.org,6974578502,M,44,Chalandri,2023-11-21,Instagram,Regular,None,254,Evening,True
+C0245,David,Blackburn,jpetty@example.com,6942 033 718,M,25,Vari,2024-01-26,Instagram,Enthusiast,Monthly Pass,326,Afternoon,False
+C0246,Deanna,Hurst,james90@example.com,(+30) 2347 0355,F,33,Glyfada,2024-01-02,Word of Mouth,Regular,None,460,Afternoon,False
+C0247,John,Crawford,stevencarter@example.net,+306994065884,M,43,Alimos,2023-12-09,Google Ads,Casual,Monthly Pass,80,Morning,False
+C0248,Amber,Cook,smithbenjamin@example.net,+30 2512 953121,F,33,Ilioupoli,2024-03-07,Google Ads,Casual,None,153,Evening,False
+C0249,Christina,Estes,gsmith@example.com,25810 45 558,F,40,Piraeus,2023-10-03,Referral Program,Enthusiast,Monthly Pass,233,Afternoon,True
+C0250,Nicole,Davenport,garnermelissa@example.net,6979 805 583,F,37,Vari,2024-02-09,Facebook Ads,Regular,None,54,Morning,False
+C0251,Robert,Gaines,danielsgavin@example.com,6915227134,M,36,Nea Smyrni,2024-03-13,Instagram,Enthusiast,10-Session Pack,294,Afternoon,False
+C0252,Anthony,Garcia,ocummings@example.com,2108849315,M,22,Halandri,2024-03-09,Google Ads,Casual,None,140,Morning,True
+C0253,Elizabeth,Frost,kroberts@example.net,2770 746486,F,41,Vari,2023-10-22,Word of Mouth,Casual,Monthly Pass,426,Afternoon,True
+C0254,Tim,Lynch,wrightjeremiah@example.net,(+30) 2063 5093,M,41,Nea Smyrni,2024-02-09,Instagram,Casual,10-Session Pack,112,Evening,True
+C0255,Garrett,Lee,wyoung@example.net,+30 2788 198891,M,44,Piraeus,2024-02-15,Google Ads,Regular,None,347,Evening,True
+C0256,Cody,Bennett,sandersaaron@example.com,2530 721 942,M,45,Kifisia,2023-12-21,Google Ads,Regular,10-Session Pack,462,Evening,True
+C0257,Jessica,Mejia,tracy54@example.org,6942 682669,F,34,Vari,2023-10-06,Walk-in/Local,Regular,Monthly Pass,17,Evening,False
+C0258,Terri,Flores,haynesrebecca@example.com,+30 2478 139123,F,29,Kifisia,2023-11-04,Word of Mouth,Regular,None,465,Afternoon,False
+C0259,William,Johnson,stephanie73@example.com,+30 6977 286788,M,27,Halandri,2023-12-16,Google Ads,Pro Trainee,None,89,Morning,True
+C0260,Christopher,Sanchez,brandonsantiago@example.net,2710096840,M,47,Alimos,2024-02-04,Google Ads,Casual,Monthly Pass,448,Afternoon,False
+C0261,Karen,Gill,simonjason@example.org,(+30) 2375 3291,F,30,Piraeus,2024-01-29,Google Ads,Regular,None,467,Afternoon,False
+C0262,Elizabeth,Johnston,james91@example.org,+30 6926 391847,F,28,Kifisia,2023-12-27,Word of Mouth,Enthusiast,Monthly Pass,239,Morning,True
+C0263,Jonathan,Gomez,qlewis@example.com,+30 2079 978602,M,32,Halandri,2023-12-11,Google Ads,Regular,None,495,Evening,False
+C0264,Ronald,Mills,michael91@example.net,2006068327,M,27,Halandri,2024-02-28,Google Ads,Regular,Monthly Pass,7,Afternoon,True
+C0265,Margaret,Williams,kristinawhite@example.net,(+30) 6940 2778,F,32,Nea Smyrni,2024-01-04,Walk-in/Local,Enthusiast,None,344,Evening,False
+C0266,Patricia,Williams,kevin80@example.org,+306936546458,F,25,Halandri,2024-01-21,Google Ads,Pro Trainee,10-Session Pack,421,Evening,False
+C0267,Denise,Briggs,caseyemily@example.com,210 293 5049,F,25,Chalandri,2023-12-26,Word of Mouth,Casual,10-Session Pack,241,Morning,False
+C0268,Jordan,Ruiz,kimberlymaynard@example.com,+306984722234,F,30,Ilioupoli,2023-11-15,Google Ads,Pro Trainee,10-Session Pack,113,Evening,True
+C0269,Joseph,Miller,qfrederick@example.net,2260036557,M,45,Vari,2023-12-15,Google Ads,Regular,Monthly Pass,465,Evening,False
+C0270,Micheal,Fleming,rachelsmith@example.net,6958 895816,M,42,Halandri,2024-01-27,Google Ads,Casual,None,59,Morning,True
+C0271,Paula,Rodriguez,wlopez@example.net,2280 665 023,F,26,Piraeus,2023-11-10,Walk-in/Local,Regular,Monthly Pass,252,Morning,True
+C0272,Kelsey,Davies,carlsonsean@example.net,6946 733 872,F,19,Alimos,2024-01-17,Referral Program,Pro Trainee,None,69,Afternoon,False
+C0273,Nicole,Schaefer,lopezrobert@example.com,+30 2065 652646,F,36,Alimos,2024-03-12,Referral Program,Regular,None,214,Evening,True
+C0274,Tara,Campbell,chadweeks@example.org,2514075570,F,50,Halandri,2024-02-03,Instagram,Casual,None,335,Morning,False
+C0275,James,Olson,emilywright@example.com,6965781585,M,44,Halandri,2024-02-26,Word of Mouth,Regular,None,480,Afternoon,True
+C0276,Christian,Franklin,jacquelinejensen@example.org,+306980627159,M,44,Nea Smyrni,2024-02-29,Google Ads,Casual,Monthly Pass,111,Afternoon,False
+C0277,Jessica,Payne,everettelizabeth@example.com,210 7678379,F,29,Nea Smyrni,2024-02-04,Instagram,Casual,Monthly Pass,50,Evening,False
+C0278,Krista,Reeves,belljohn@example.net,2850 502 949,F,39,Nea Smyrni,2023-10-04,Referral Program,Casual,None,31,Afternoon,False
+C0279,Jenna,Oneal,wellsleslie@example.com,210 399 7192,F,28,Kifisia,2024-02-25,Google Ads,Casual,None,485,Afternoon,True
+C0280,Danielle,Smith,charris@example.org,210 7720269,F,43,Chalandri,2023-12-23,Google Ads,Casual,10-Session Pack,328,Evening,True
+C0281,Brittney,Lewis,dana80@example.net,29920 55 662,F,23,Nea Smyrni,2023-10-08,Google Ads,Casual,None,124,Morning,True
+C0282,Raymond,Mclaughlin,brandygibson@example.com,210 189 7472,M,27,Alimos,2024-01-31,Google Ads,Regular,None,106,Evening,True
+C0283,Cristian,Santos,darlene31@example.org,210 1867121,M,48,Chalandri,2023-11-03,Google Ads,Casual,None,168,Morning,True
+C0284,Shawn,Collier,davisfrancis@example.com,2770992472,M,30,Marousi,2023-12-24,Word of Mouth,Casual,Monthly Pass,66,Evening,False
+C0285,Dustin,Holt,xwest@example.org,2300 127514,M,23,Kifisia,2024-02-02,Instagram,Enthusiast,Monthly Pass,338,Morning,True
+C0286,Kyle,Sullivan,ojames@example.net,210 328 6016,M,25,Nea Smyrni,2024-03-07,Referral Program,Regular,None,404,Morning,False
+C0287,Dalton,Dean,ithompson@example.net,2180 325828,M,25,Marousi,2024-02-07,Walk-in/Local,Regular,None,135,Morning,True
+C0288,Jason,Bennett,nicole92@example.net,210 775 9727,M,45,Halandri,2024-01-27,Instagram,Casual,Monthly Pass,269,Morning,True
+C0289,Eric,Wood,bullockmiranda@example.net,2284039414,M,37,Vari,2023-11-13,Google Ads,Casual,Monthly Pass,398,Afternoon,True
+C0290,Rebecca,Escobar,kevin94@example.com,6909416594,F,36,Alimos,2024-01-14,Instagram,Casual,None,113,Evening,True
+C0291,Todd,Turner,npark@example.com,+302230154511,M,45,Alimos,2024-01-19,Word of Mouth,Casual,10-Session Pack,154,Afternoon,True
+C0292,Matthew,Ward,coffeyamber@example.net,210 7655082,M,23,Vari,2023-12-17,Google Ads,Casual,None,433,Afternoon,False
+C0293,Kristi,Phillips,kristy31@example.org,6956608417,F,43,Kifisia,2024-02-29,Word of Mouth,Casual,None,251,Evening,False
+C0294,Patrick,Guerra,webbkelly@example.org,+30 6970 787791,M,24,Kifisia,2024-01-02,Instagram,Casual,10-Session Pack,164,Evening,True
+C0295,Bryan,Ward,dparrish@example.org,+30 6959 090449,M,24,Marousi,2024-02-27,Word of Mouth,Casual,None,140,Evening,False
+C0296,Michael,Stevenson,vasquezchristopher@example.org,6955902146,M,37,Ilioupoli,2024-02-02,Instagram,Regular,Monthly Pass,271,Afternoon,False
+C0297,Rachel,Wiley,davidwilliams@example.org,+306920245946,F,38,Ilioupoli,2024-02-05,Instagram,Casual,None,220,Morning,True
+C0298,Peter,Miller,jbryant@example.net,210 636 0462,M,45,Alimos,2023-11-09,Facebook Ads,Regular,None,369,Morning,False
+C0299,Carol,Brown,fbailey@example.org,+306916834429,F,39,Chalandri,2023-11-15,Walk-in/Local,Regular,10-Session Pack,211,Afternoon,False
+C0300,Brian,Payne,qnelson@example.com,23510 62 058,M,37,Halandri,2024-01-12,Google Ads,Regular,None,373,Morning,False
+C0301,James,George,tlewis@example.org,2962097196,M,35,Nea Smyrni,2024-03-16,Referral Program,Casual,10-Session Pack,340,Afternoon,False
+C0302,Peter,Porter,maryestes@example.net,+302614423939,M,22,Vari,2024-01-10,Instagram,Enthusiast,None,34,Morning,True
+C0303,Nathaniel,Chambers,susan04@example.org,2806008489,M,27,Halandri,2024-01-09,Referral Program,Regular,None,49,Evening,False
+C0304,Tracey,Phillips,antonio32@example.net,(+30) 2140 5553,F,47,Marousi,2023-12-07,Walk-in/Local,Casual,None,284,Morning,False
+C0305,Alexis,Williams,tiffany13@example.com,(+30) 2395 0381,F,39,Kifisia,2024-02-26,Instagram,Enthusiast,Monthly Pass,210,Afternoon,False
+C0306,Denise,Schwartz,daniel21@example.net,+30 2723 694426,F,29,Glyfada,2023-11-27,Google Ads,Pro Trainee,None,495,Afternoon,False
+C0307,Ronnie,Peters,nathaniel31@example.com,6975 959003,M,33,Kifisia,2023-12-02,Google Ads,Casual,10-Session Pack,295,Evening,True
+C0308,Bradley,Chavez,rodriguezmatthew@example.com,+30 2323 446315,M,26,Vari,2023-10-29,Word of Mouth,Casual,None,114,Morning,False
+C0309,Kelly,Davis,rickychase@example.com,6933 221455,F,35,Nea Smyrni,2024-02-20,Word of Mouth,Enthusiast,10-Session Pack,58,Afternoon,True
+C0310,Gerald,Thomas,melvinfox@example.org,+30 6926 244966,M,31,Alimos,2023-12-30,Google Ads,Enthusiast,None,498,Evening,True
